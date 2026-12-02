@@ -39,6 +39,17 @@ Open the notebook, select the environment's Python kernel and run all cells. The
 
 Times New Roman is required. The font folder must contain `times.ttf` and `timesbd.ttf`. The default is `C:/Windows/Fonts`; change `FONT_DIR` for another location. Fonts are supplied separately.
 
+## Data Collection and Processing
+
+The final dataset was generated through an 11-step data pipeline, which can be summarized into three main phases:
+
+1. **Collection & Initial Cleaning**: Text data was collected via a custom Python web crawler, followed by data export, deduplication, and an initial round of noise cancellation.
+2. **Semantic Modelling & Deep Cleaning**: The DeepSeek API was used for semantic analysis and hierarchical modelling. A second deep noise-cancellation step filtered out unrelated content and pure tags, followed by single-event extraction.
+3. **Annotation & Validation**: The processed data was further excavated for governance advice and pain points, followed by comprehensive data improvement and accuracy validation to generate the final workbook.
+
+**Data Availability:**
+Due to platform terms of service and privacy concerns, the complete raw dataset and processing scripts are not included in this public repository. The final processed workbook (`annotations.xlsx`) is provided separately for reproduction.
+
 ## Data
 
 The final workbook contains 20,314 numbered text records. Keep its original worksheet headers and column positions when renaming the file. The reader checks those headers and includes rows with a record number in column A.
