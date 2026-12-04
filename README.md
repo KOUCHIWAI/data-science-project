@@ -8,10 +8,15 @@ This notebook calculates label frequencies from the final Guangzhou e-bike annot
 
 | File | Contents |
 | --- | --- |
-| `plot_ebike_annotations.ipynb` | Analysis, plotting code, tables and figures |
+| `Data visualization.ipynb` | Analysis, plotting code, tables and figures |
 | `requirements.txt` | Drawing and notebook dependencies |
 | `README.md` | Setup and counting methods |
 | `Datasets` | Annotated datasets at each stage, plus the annotation manual |
+| `Visual diagrams/【Figure 1】` - `Visual diagrams/【Figure 8】` | Main result figures used in the report |
+| `Visual diagrams/05-map-and-wordclouds.jpg` | Composite: district map plus location word clouds |
+| `Visual diagrams/【Accuracy Validation 01】What was compared？.jpg` | Validation design: what was compared against what |
+| `Visual diagrams/【Accuracy Validation 02】Headline numbers.jpg` | Agreement and macro-F1 summary |
+| `Visual diagrams/【Accuracy Validation 03–08】Confusion Matrix 01–06` | One confusion matrix per coded dimension |
 
 ## Setup
 
