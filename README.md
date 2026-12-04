@@ -47,9 +47,6 @@ The final dataset was generated through an 11-step data pipeline, which can be s
 2. **Semantic Modelling & Deep Cleaning**: The DeepSeek API was used for semantic analysis and hierarchical modelling. A second deep noise-cancellation step filtered out unrelated content and pure tags, followed by single-event extraction.
 3. **Annotation & Validation**: The processed data was further excavated for governance advice and pain points, followed by comprehensive data improvement and accuracy validation to generate the final workbook.
 
-**Data Availability:**
-Due to platform terms of service and privacy concerns, the complete raw dataset and processing scripts are not included in this public repository. The final processed workbook (`annotations.xlsx`) is provided separately for reproduction.
-
 ## Data
 
 The final workbook contains 20,314 numbered text records. Keep its original worksheet headers and column positions when renaming the file. The reader checks those headers and includes rows with a record number in column A.
