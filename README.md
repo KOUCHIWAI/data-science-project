@@ -8,7 +8,7 @@ This notebook calculates label frequencies from the final Guangzhou e-bike annot
 
 | File | Contents |
 | --- | --- |
-| `Data visualization.ipynb` | Analysis, plotting code, tables and figures |
+| `data screening, modelling and visualization` | ipynb documents - for data screening, modelling and visualization |
 | `requirements.txt` | Drawing and notebook dependencies |
 | `README.md` | Setup and counting methods |
 | `Datasets` | Annotated datasets at each stage, plus the annotation manual |
@@ -23,7 +23,11 @@ This notebook calculates label frequencies from the final Guangzhou e-bike annot
 Use Python 3.11 or later. Save a copy of the final annotation workbook as `data/annotations.xlsx` beside the notebook.
 
 ```text
-Data visualization.ipynb
+data screening, modelling and visualization/
+    Data acquisition ( web crawler for Xiaohongshu ).ipynb
+    Data semantic analysis and modelling ( with DeepSeek-v4.1-flash LLM ).ipynb
+    Accuracy validation .ipynb
+    Data visualization.ipynb
 requirements.txt
 README.md
 Datasets/
