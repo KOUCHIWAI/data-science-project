@@ -11,18 +11,35 @@ This notebook calculates label frequencies from the final Guangzhou e-bike annot
 | `plot_ebike_annotations.ipynb` | Analysis, plotting code, tables and figures |
 | `requirements.txt` | Drawing and notebook dependencies |
 | `README.md` | Setup and counting methods |
+| `Datasets` | Annotated datasets at each stage, plus the annotation manual |
 
 ## Setup
 
 Use Python 3.11 or later. Save a copy of the final annotation workbook as `data/annotations.xlsx` beside the notebook.
 
 ```text
-visualization/
-    plot_ebike_annotations.ipynb
-    requirements.txt
-    README.md
-    data/
-        annotations.xlsx
+Data visualization.ipynb
+requirements.txt
+README.md
+Datasets/
+    Datasets description.md
+    Pre-modelling dataset（22127 records）.xlsx
+    Data after deep noise removal (20,314 records).xlsx
+    Annotation manual.docx
+    The final dataset ( annotated version ).xlsx
+Visual diagrams/
+    【Accuracy Validation 01】What was compared？.jpg
+    【Accuracy Validation 02】Headline numbers.jpg
+    【Accuracy Validation 03】Confusion Matrix 01：Speaker Type.jpg
+    【Accuracy Validation 04】Confusion Matrix 02：Stances.jpg
+    【Accuracy Validation 05】Confusion Matrix 03：Governance Pain Point.jpg
+    【Accuracy Validation 06】Confusion Matrix 04：Event Type.jpg
+    【Accuracy Validation 07】Confusion Matrix 05：City and District.jpg
+    【Accuracy Validation 08】Confusion Matrix 06：Specific Place.jpg
+    【Figure 1】.jpg
+    【Figure 2】.jpg
+    【Figure 3】.jpg
+    【Figure 4】.jpg
 ```
 
 Run these commands from the visualization folder on Windows.
@@ -49,7 +66,7 @@ The final dataset was generated through an 11-step data pipeline, which can be s
 
 ## Data
 
-The final workbook contains 20,314 numbered text records. Keep its original worksheet headers and column positions when renaming the file. The reader checks those headers and includes rows with a record number in column A.
+The final workbook (The final dataset ( annotated version ).xlsx) contains 20,314 numbered text records. Keep its original worksheet headers and column positions when renaming the file. The reader checks those headers and includes rows with a record number in column A.
 
 | Columns | Annotations |
 | --- | --- |
@@ -70,11 +87,14 @@ The Sankey diagram counts every speaker–stance pair within each record. Twenty
 
 ## Outputs
 
-| File in `figures/` | Contents |
+| File in 'Visual diagrams'| Content |
 | --- | --- |
-| `01-speaker-types-and-stances.png` | Speaker–stance Sankey diagram |
-| `02-governance-challenges-events-and-outcomes.png` | Pain-point and event pies with gray word clouds |
-| `03-governance-recommendations.png` | Recommendation pie with a gray subcategory cloud |
+| `【Figure 1】`–`【Figure 8】` | Main result figures used in the report |
+| `05-map-and-wordclouds.jpg` | Composite: district map plus location word clouds |
+| `【Accuracy Validation 01】What was compared？.jpg` | Validation design: what was compared against what |
+| `【Accuracy Validation 02】Headline numbers.jpg` | Agreement and macro-F1 summary |
+| `【Accuracy Validation 03–08】Confusion Matrix 01–06` | One confusion matrix per coded dimension |
+
 
 All text uses Times New Roman. Each PNG is 3,600 pixels wide with 300 dpi metadata. The notebook gives the frequency tables and discusses the results beside each figure.
 
